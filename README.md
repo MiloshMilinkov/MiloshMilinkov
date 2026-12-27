@@ -1,44 +1,41 @@
-# Hi, I'm Miloš 👋
+# Hi, I’m Miloš 👋
 
-Software developer in Belgrade, Serbia. Since 2022 I've worked at **Euronet Worldwide** on financial back-office and reporting systems in C#, .NET and SQL Server. Outside work I build websites for small businesses and side-project apps, mostly in Vue, React and TypeScript.
+I’m a software developer in Belgrade, Serbia. Since 2022 I’ve worked on financial reporting and back-office systems at **Euronet Worldwide** using C#, .NET and SQL Server. Outside work I build websites for local businesses and tools for Windows and the web.
 
-🌐 [Portfolio](https://milos-milinkov.milos300399.workers.dev) · 💼 [LinkedIn](https://www.linkedin.com/in/milošmilinkov/)
+[Portfolio](https://milos-milinkov.milos300399.workers.dev) · [LinkedIn](https://www.linkedin.com/in/milošmilinkov/)
 
-## 🧰 What I work with
+## Selected projects
+
+| [Prime Mover](https://prime-mover.milos300399.workers.dev) | [Advokatska kancelarija Vladić](https://advokat-vladic.milos300399.workers.dev) |
+| :--- | :--- |
+| [<img src="https://raw.githubusercontent.com/MiloshMilinkov/PrimeMover/main/docs/screenshots/exercise-bench-press.png" width="400" alt="Prime Mover highlights the muscles involved in a bench press">](https://prime-mover.milos300399.workers.dev) | [<img src="https://raw.githubusercontent.com/MiloshMilinkov/advokat-vladic/main/docs/screenshot.jpg" width="400" alt="Homepage of the Vladić law office">](https://advokat-vladic.milos300399.workers.dev) |
+| Pick an exercise and see which muscles work hardest on an interactive 3D model. | A law firm website where the team publishes its own articles through a built-in editor. |
+| React · TypeScript · three.js · [Source](https://github.com/MiloshMilinkov/PrimeMover) | Vue · TypeScript · Cloudflare D1 · [Source](https://github.com/MiloshMilinkov/advokat-vladic) |
+
+- **[ARIZONALIFTS](https://arizonalifts.com)** — A bilingual coaching site with English and Serbian pages, training packages and the coach’s latest social posts. [Source](https://github.com/MiloshMilinkov/ArizonaLiftsWebSite)
+- **[ProjectAnvil](https://github.com/MiloshMilinkov/ProjectAnvil)** — A workspace that connects project plans, tasks, notes and canvases. Built with React and TypeScript.
+- **[DiskSweep](https://github.com/MiloshMilinkov/DiskSweep)** — A Windows cleanup tool built in C# and WPF. Files go to the Recycle Bin or a quarantine folder so they can be restored.
+- **[My portfolio](https://milos-milinkov.milos300399.workers.dev)** — A collection of my web projects, built with Vue and TypeScript and prerendered for Cloudflare Workers. [Source](https://github.com/MiloshMilinkov/MilosMilinkovPortfolio)
+
+<details>
+<summary>More desktop tools, concept sites and my thesis</summary>
+
+- [FrameDoctor](https://github.com/MiloshMilinkov/FrameDoctor) checks display and hardware settings and records frame times to help explain game stutters.
+- [KeepItInCheck](https://github.com/MiloshMilinkov/KeepItInCheck) shows which Windows apps use the most memory and CPU. It asks before closing idle apps.
+- I designed three concept sites for local businesses — [Lovely Layers](https://lovely-layers.milos300399.workers.dev), [Mabel’s Chair](https://mabels-chair.milos300399.workers.dev) and [Little Fern Coffee](https://little-fern-coffee.milos300399.workers.dev).
+- [Silicon Lottery](https://github.com/MiloshMilinkov/SiliconLottery_Extended) is the continuation of my BSc thesis, a computer parts store built with Angular and ASP.NET Core.
+
+</details>
+
+## What I work with
 
 [![C#, .NET, TypeScript, JavaScript, Vue, React, Node.js, Cloudflare, Git](https://skillicons.dev/icons?i=cs,dotnet,ts,js,vue,react,nodejs,cloudflare,git)](https://skillicons.dev)
 
-- **At work, every day (4+ years):** C# · .NET / .NET Framework · Microsoft SQL Server (T-SQL, stored procedures) · SSIS
-- **In my own projects:** TypeScript · JavaScript · Vue 3 · React · Node.js / Express · SQLite · Cloudflare Workers · Git
-- **Newer to me, used in side projects built with AI agents:** Rust and Tauri (Windows apps) · Svelte · three.js
+- **At work** — C#, .NET Framework, .NET, SQL Server, T-SQL, stored procedures and SSIS.
+- **Personal projects** — TypeScript, JavaScript, Vue, React, Node.js, SQLite, Cloudflare Workers and Git.
+- **Learning through side projects** — Rust, Tauri, Svelte and three.js.
 
-## 🚀 Projects
-
-**Client websites, live, hosted and maintained by me**
-
-- **[Advokatska kancelarija Vladić](https://advokat-vladic.milos300399.workers.dev)**: law office site. The office writes its own blog posts in an admin editor, and pages are rendered on the server so search engines see the full text.<br>
-  <sub>Vue 3 · TypeScript · Cloudflare Workers · D1 · [source](https://github.com/MiloshMilinkov/advokat-vladic)</sub>
-- **[ARIZONALIFTS](https://arizonalifts.com)**: fitness coach site on the client's own domain, in English and Serbian, with her latest Instagram and TikTok posts.<br>
-  <sub>Vue 3 · JavaScript · [source](https://github.com/MiloshMilinkov/ArizonaLiftsWebSite)</sub>
-
-**Side projects**
-
-- **[Prime Mover](https://prime-mover.milos300399.workers.dev)** (live): 3D anatomy explorer. Pick one of 128 exercises and see which of 86 muscles do the work, with the 71 studies behind it.<br>
-  <sub>React · TypeScript · three.js · [source](https://github.com/MiloshMilinkov/PrimeMover)</sub>
-- **[ProjectAnvil](https://github.com/MiloshMilinkov/ProjectAnvil)**: offline-capable workspace for projects, tasks, notes and canvases, tested with Playwright on Chromium, Firefox and WebKit.<br>
-  <sub>React · TypeScript · Vite</sub>
-- **[DiskSweep](https://github.com/MiloshMilinkov/DiskSweep)** (in progress, phase 2 of 3): Windows disk clean-up app that only moves files to the Recycle Bin or a quarantine you can restore from. Its safety rules are covered by tests.<br>
-  <sub>C# · .NET 8 · WPF</sub>
-- **[KeepItInCheck](https://github.com/MiloshMilinkov/KeepItInCheck)**: panel on the edge of the screen that shows which apps hold your RAM and CPU, and closes idle ones after you confirm.<br>
-  <sub>Rust · Tauri · React</sub>
-- **[FrameDoctor](https://github.com/MiloshMilinkov/FrameDoctor)** (first milestone): Windows tray app that finds settings costing game performance (refresh rate, RAM speed, wrong GPU) and records frame times to explain stutters.<br>
-  <sub>Rust · Tauri · Svelte</sub>
-
-**Concept sites for local businesses:** [Lovely Layers](https://lovely-layers.milos300399.workers.dev) · [Mabel's Chair](https://mabels-chair.milos300399.workers.dev) · [Little Fern Coffee](https://little-fern-coffee.milos300399.workers.dev)
-
-**Earlier:** [Silicon Lottery](https://github.com/MiloshMilinkov/SiliconLottery_Extended), my BSc thesis, an online store for computer parts (.NET 7 Web API, Angular, SQL Server).
-
-## 🤖 How I work with AI
+## How I work with AI
 
 ![Claude Code](https://img.shields.io/badge/Claude_Code-D97757?style=for-the-badge) ![OpenAI Codex](https://img.shields.io/badge/OpenAI_Codex-10A37F?style=for-the-badge)
 
@@ -46,7 +43,7 @@ AI agents write much of the code in my side projects. My part is the spec, the p
 
 - Each project keeps its rules for the agent in a `CLAUDE.md` or `AGENTS.md`, for example [DiskSweep's safety rules](https://github.com/MiloshMilinkov/DiskSweep/blob/main/CLAUDE.md).
 - Bigger features start as a written spec and a step-by-step plan, committed with the code, for example [FrameDoctor's spec and plan](https://github.com/MiloshMilinkov/FrameDoctor/tree/main/docs/superpowers).
-- The whole setup is public: **[claude-workflow](https://github.com/MiloshMilinkov/claude-workflow)**.
+- I publish the workflow in [claude-workflow](https://github.com/MiloshMilinkov/claude-workflow).
 
 ---
 

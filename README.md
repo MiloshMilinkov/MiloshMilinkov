@@ -6,13 +6,13 @@ I’m a software developer in Belgrade, Serbia. Since 2022 I’ve worked on fina
 
 ## Selected projects
 
-| [Prime Mover](https://prime-mover.milos300399.workers.dev) | [Advokatska kancelarija Vladić](https://advokat-vladic.milos300399.workers.dev) |
+| [Prime Mover](https://prime-mover.milos300399.workers.dev) | [ARIZONALIFTS](https://arizonalifts.com) |
 | :--- | :--- |
-| [<img src="https://raw.githubusercontent.com/MiloshMilinkov/PrimeMover/main/docs/screenshots/exercise-bench-press.png" width="400" alt="Prime Mover highlights the muscles involved in a bench press">](https://prime-mover.milos300399.workers.dev) | [<img src="https://raw.githubusercontent.com/MiloshMilinkov/advokat-vladic/main/docs/screenshot.jpg" width="400" alt="Homepage of the Vladić law office">](https://advokat-vladic.milos300399.workers.dev) |
-| Pick an exercise and see which muscles work hardest on an interactive 3D model. | A law firm website where the team publishes its own articles through a built-in editor. |
-| React · TypeScript · three.js · [Source](https://github.com/MiloshMilinkov/PrimeMover) | Vue · TypeScript · Cloudflare D1 · [Source](https://github.com/MiloshMilinkov/advokat-vladic) |
+| [<img src="https://raw.githubusercontent.com/MiloshMilinkov/PrimeMover/main/docs/screenshots/exercise-bench-press.png" width="400" alt="Prime Mover highlights the muscles involved in a bench press">](https://prime-mover.milos300399.workers.dev) | [<img src="https://raw.githubusercontent.com/MiloshMilinkov/ArizonaLiftsWebSite/main/docs/screenshot.jpg" width="400" alt="ARIZONALIFTS personal training homepage">](https://arizonalifts.com) |
+| Pick an exercise and see which muscles work hardest on an interactive 3D model. | Explore coaching packages and client results in English and Serbian. |
+| React · TypeScript · three.js · [Source](https://github.com/MiloshMilinkov/PrimeMover) | Vue 3 · Vite · Cloudflare Pages · [Source](https://github.com/MiloshMilinkov/ArizonaLiftsWebSite) |
 
-- **[ARIZONALIFTS](https://arizonalifts.com)** — A bilingual coaching site with English and Serbian pages, training packages and the coach’s latest social posts. [Source](https://github.com/MiloshMilinkov/ArizonaLiftsWebSite)
+- **[Advokatska kancelarija Vladić](https://advokat-vladic.milos300399.workers.dev)** — A law firm website where the team publishes its own articles through a built-in editor. [Source](https://github.com/MiloshMilinkov/advokat-vladic)
 - **[ProjectAnvil](https://github.com/MiloshMilinkov/ProjectAnvil)** — A workspace that connects project plans, tasks, notes and canvases. Built with React and TypeScript.
 - **[DiskSweep](https://github.com/MiloshMilinkov/DiskSweep)** — A Windows cleanup tool built in C# and WPF. Files go to the Recycle Bin or a quarantine folder so they can be restored.
 - **[My portfolio](https://milos-milinkov.milos300399.workers.dev)** — A collection of my web projects, built with Vue and TypeScript and prerendered for Cloudflare Workers. [Source](https://github.com/MiloshMilinkov/MilosMilinkovPortfolio)
